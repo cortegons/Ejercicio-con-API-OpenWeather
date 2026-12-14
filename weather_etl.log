@@ -7721,3 +7721,13 @@
 2026-12-13 20:39:04,295 INFO:Datos obtenidos correctamente para Bogotá: {'city': 'Bogotá', 'temperature': 291.39, 'humidity': 54, 'weather_description': 'broken clouds', 'wind_speed': 5.81}
 2026-12-13 20:39:05,340 INFO:Coordenadas de Paris: Lat 48.8588897, Lon 2.3200410217200766
 2026-12-13 20:39:05,429 INFO:Datos obtenidos correctamente para Paris: {'city': 'Paris', 'temperature': 281.44, 'humidity': 87, 'weather_description': 'broken clouds', 'wind_speed': 3.09}
+2026-12-14 23:58:22,078 INFO:Coordenadas de London: Lat 51.5074456, Lon -0.1277653
+2026-12-14 23:58:22,275 INFO:Datos obtenidos correctamente para London: {'city': 'London', 'temperature': 285.81, 'humidity': 87, 'weather_description': 'overcast clouds', 'wind_speed': 4.63}
+2026-12-14 23:58:23,405 INFO:Coordenadas de New York: Lat 40.7127281, Lon -74.0060152
+2026-12-14 23:58:23,602 INFO:Datos obtenidos correctamente para New York: {'city': 'New York', 'temperature': 288.87, 'humidity': 95, 'weather_description': 'heavy intensity rain', 'wind_speed': 7.72}
+2026-12-14 23:58:24,740 INFO:Coordenadas de Tokyo: Lat 35.6768601, Lon 139.7638947
+2026-12-14 23:58:24,937 INFO:Datos obtenidos correctamente para Tokyo: {'city': 'Tokyo', 'temperature': 280.84, 'humidity': 68, 'weather_description': 'broken clouds', 'wind_speed': 9.26}
+2026-12-14 23:58:26,066 INFO:Coordenadas de Bogotá: Lat 4.7110053, Lon -74.0720857
+2026-12-14 23:58:26,269 INFO:Datos obtenidos correctamente para Bogotá: {'city': 'Bogotá', 'temperature': 291.14, 'humidity': 55, 'weather_description': 'few clouds', 'wind_speed': 4.63}
+2026-12-14 23:58:27,400 INFO:Coordenadas de Paris: Lat 48.8588897, Lon 2.3200410217200766
+2026-12-14 23:58:27,596 INFO:Datos obtenidos correctamente para Paris: {'city': 'Paris', 'temperature': 283.79, 'humidity': 92, 'weather_description': 'overcast clouds', 'wind_speed': 4.12}
