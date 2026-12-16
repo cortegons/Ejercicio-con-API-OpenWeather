@@ -3864,3 +3864,8 @@ execution_time,city,temperature,humidity,weather_description,wind_speed,executio
 2026-12-16 01:45:34,Tokyo,281.21,62,broken clouds,4.63,2026-12-16 01:45:34
 2026-12-16 01:45:35,Bogotá,288.67,65,scattered clouds,2.06,2026-12-16 01:45:35
 2026-12-16 01:45:36,Paris,282.76,91,broken clouds,3.09,2026-12-16 01:45:36
+2026-12-16 16:30:21,London,284.32,90,light rain,4.63,2026-12-16 16:30:21
+2026-12-16 16:30:22,New York,277.01,87,moderate rain,10.8,2026-12-16 16:30:22
+2026-12-16 16:30:23,Tokyo,281.67,73,broken clouds,4.12,2026-12-16 16:30:23
+2026-12-16 16:30:24,Bogotá,292.37,47,broken clouds,7.15,2026-12-16 16:30:24
+2026-12-16 16:30:26,Paris,280.23,90,few clouds,3.6,2026-12-16 16:30:26
